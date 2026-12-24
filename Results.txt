@@ -1,0 +1,21 @@
+AIR QUALITY ANALYSIS - QUICK RESULTS
+Student: Fatima Noor
+Class: BSAI-A
+
+Dataset shape: 29531 rows x 16 columns
+Dropped columns (>50% missing, excluding model features): ['Xylene']
+Average PM2.5: 64.51
+Maximum PM2.5: 949.99
+PM2.5 standard deviation: 59.81
+PM2.5 readings above 100: 4417
+City with highest average PM2.5: Delhi (117.13)
+Regression rows: 16916
+R-squared: 0.7367
+MAE: 15.6726
+Largest absolute regression coefficient: PM10 (0.4710)
+
+Graph findings:
+- Delhi 2019 daily PM2.5 chart contains 365 daily records; it shows how PM2.5 changed across the year.
+- Delhi has the highest average PM2.5 among the five cities shown.
+- PM2.5 and PM10 have a correlation of 0.816 in the available paired readings.
+- The histogram shows the frequency distribution of PM2.5 values and whether readings cluster in lower or higher ranges.
